@@ -58,7 +58,7 @@
         {"rot": "prompt-ficha-extrativa.md (templates do ARCKHÉSEO)", "icone": "chat",
          "conteudo": "Você extrai a ementa de um curso a partir do TEXTO DA PÁGINA dele. Regras:\n- EXTRATIVO: copie títulos de módulos/trilhas exatamente como aparecem (pode remover emoji). Frases de\n  \"público\", \"aprende\" e \"constrói\" devem reusar as palavras da página; não invente nada.\n- Não inclua preço, gratuidade, promoções, depoimentos ou números de alunos.\n- Se um campo não estiver na página, use [] ou null.\nResponda SOMENTE JSON: {\"estrutura\":[{\"titulo\":\"\",\"detalhe\":\"\"}],\"aprende\":[\"\"],\"publico\":[\"\"],\n\"constroi\":[\"\"],\"pre_requisitos\":[\"\"],\"carga_horaria\":null,\"nivel\":null}\nLimites: estrutura até 12 itens — só trilhas/módulos/aulas do conteúdo, nunca seções da página\n(\"Para quem é\", \"FAQ\", \"Comece agora\")."},
         {"rot": "Rodar a trava (validar_extracao.mjs)", "icone": "terminal",
-         "conteudo": "git clone https://github.com/linnoff88-dev/ARCKHÉseo-metodo.git\ncd ARCKHÉseo-metodo\n# fonte.txt = texto da página real do item\nnode tools/validar_extracao.mjs fonte.txt \"Hidratação e dobras\"\nnode tools/validar_extracao.mjs fonte.txt \"Curso com 12 aulas sobre fermentação natural\""},
+         "conteudo": "git clone https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/ ARCKHÉseo-metodo\n# fonte.txt = texto da página real do item\nnode tools/validar_extracao.mjs fonte.txt \"Hidratação e dobras\"\nnode tools/validar_extracao.mjs fonte.txt \"Curso com 12 aulas sobre fermentação natural\""},
         {"rot": "fonte.txt usado no exemplo", "icone": "arquivo",
          "conteudo": "Curso de pão de fermentação natural\nMódulo 1: O levain do zero\nMódulo 2: Hidratação e dobras\nMódulo 3: Forno doméstico\nCarga: 6 aulas de 20 minutos.\nPara quem já faz pão com fermento comum e quer migrar para o levain."}
       ],
@@ -115,8 +115,8 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "validar_extracao.mjs (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/tools/validar_extracao.mjs", "icone": "terminal"},
-        {"t": "prompt-ficha-extrativa.md (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/templates/prompt-ficha-extrativa.md", "icone": "arquivo"},
+        {"t": "validar_extracao.mjs (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "terminal"},
+        {"t": "prompt-ficha-extrativa.md (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "arquivo"},
         {"t": "Google: políticas de spam, conteúdo escalado (inglês)", "href": "https://developers.google.com/search/docs/essentials/spam-policies", "icone": "escudo"}
       ]
     }

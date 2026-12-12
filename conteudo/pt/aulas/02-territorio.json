@@ -116,7 +116,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Método ARCKHÉSEO, etapa 5 (MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/docs/METODO.md", "icone": "arquivo"},
+        {"t": "Método ARCKHÉSEO, etapa 5 (MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "arquivo"},
         {"t": "Google: URLs duplicadas e canônicas (inglês)", "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls", "icone": "lupa"},
         {"t": "Google: redirecionamentos 301 (inglês)", "href": "https://developers.google.com/search/docs/crawling-indexing/301-redirects", "icone": "seta"}
       ]

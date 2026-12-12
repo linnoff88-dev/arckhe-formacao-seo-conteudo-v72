@@ -119,7 +119,7 @@
       "links": [
         {"t": "Google: recursos de IA na Busca (inglês)", "href": "https://developers.google.com/search/docs/appearance/ai-features", "icone": "lupa"},
         {"t": "Google: atualizações da documentação (inglês)", "href": "https://developers.google.com/search/updates", "icone": "calendario"},
-        {"t": "Checklist de qualidade do ARCKHÉSEO (MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"}
+        {"t": "Checklist de qualidade do ARCKHÉSEO (MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "check"}
       ]
     }
   ]

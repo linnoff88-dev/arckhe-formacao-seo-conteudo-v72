@@ -132,7 +132,7 @@
         {
           "rot": "Run the check (validar_extracao.mjs)",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/linnoff88-dev/ARCKHÉseo-metodo.git\ncd ARCKHÉseo-metodo\n# fonte.txt = text of the item's actual page\nnode tools/validar_extracao.mjs fonte.txt \"Hydration and folds\"\nnode tools/validar_extracao.mjs fonte.txt \"Natural-fermentation bread course with 12 lessons\""
+          "conteudo": "git clone https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/ ARCKHÉseo-metodo\n# fonte.txt = text of the item's actual page\nnode tools/validar_extracao.mjs fonte.txt \"Hydration and folds\"\nnode tools/validar_extracao.mjs fonte.txt \"Natural-fermentation bread course with 12 lessons\""
         },
         {
           "rot": "fonte.txt used in the example",
@@ -255,12 +255,12 @@
       "links": [
         {
           "t": "validar_extracao.mjs (ARCKHÉSEO, MIT)",
-          "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/tools/validar_extracao.mjs",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/",
           "icone": "terminal"
         },
         {
           "t": "prompt-ficha-extrativa.md (ARCKHÉSEO, MIT)",
-          "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/templates/prompt-ficha-extrativa.md",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/",
           "icone": "arquivo"
         },
         {

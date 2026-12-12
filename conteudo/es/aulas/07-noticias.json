@@ -250,12 +250,12 @@
         },
         {
           "t": "jsonld-newsarticle.json (ARCKHÉSEO, MIT)",
-          "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/templates/jsonld-newsarticle.json",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/",
           "icone": "arquivo"
         },
         {
           "t": "prompt-texto-noticia.md (ARCKHÉSEO, MIT)",
-          "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/templates/prompt-texto-noticia.md",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/",
           "icone": "chat"
         }
       ]

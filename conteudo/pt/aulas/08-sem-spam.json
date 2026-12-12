@@ -211,8 +211,8 @@
       "links": [
         {"t": "Google: políticas de spam (inglês)", "href": "https://developers.google.com/search/docs/essentials/spam-policies", "icone": "escudo"},
         {"t": "Google: conteúdo gerado com IA (inglês)", "href": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content", "icone": "robo"},
-        {"t": "Checklist de qualidade do ARCKHÉSEO (MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"},
-        {"t": "ARCKHÉSEO sistemas: ferramentas abertas", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-sistemas", "icone": "terminal"}
+        {"t": "Checklist de qualidade do ARCKHÉSEO (MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "check"},
+        {"t": "ARCKHÉSEO sistemas: ferramentas abertas", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "terminal"}
       ]
     }
   ]

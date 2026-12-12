@@ -132,7 +132,7 @@
         {
           "rot": "Ejecutar la traba (validar_extracao.mjs)",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/linnoff88-dev/ARCKHÉseo-metodo.git\ncd ARCKHÉseo-metodo\n# fonte.txt = texto de la página real del ítem\nnode tools/validar_extracao.mjs fonte.txt \"Hidratación y pliegues\"\nnode tools/validar_extracao.mjs fonte.txt \"Curso con 12 clases sobre fermentación natural\""
+          "conteudo": "git clone https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/ ARCKHÉseo-metodo\n# fonte.txt = texto de la página real del ítem\nnode tools/validar_extracao.mjs fonte.txt \"Hidratación y pliegues\"\nnode tools/validar_extracao.mjs fonte.txt \"Curso con 12 clases sobre fermentación natural\""
         },
         {
           "rot": "fonte.txt usado en el ejemplo",
@@ -255,12 +255,12 @@
       "links": [
         {
           "t": "validar_extracao.mjs (ARCKHÉSEO, MIT)",
-          "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/tools/validar_extracao.mjs",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/",
           "icone": "terminal"
         },
         {
           "t": "prompt-ficha-extrativa.md (ARCKHÉSEO, MIT)",
-          "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/templates/prompt-ficha-extrativa.md",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/",
           "icone": "arquivo"
         },
         {

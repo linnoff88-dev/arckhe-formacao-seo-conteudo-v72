@@ -116,8 +116,8 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "Google: dados estruturados de artigo (inglês)", "href": "https://developers.google.com/search/docs/appearance/structured-data/article", "icone": "lupa"},
-        {"t": "jsonld-newsarticle.json (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/templates/jsonld-newsarticle.json", "icone": "arquivo"},
-        {"t": "prompt-texto-noticia.md (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/templates/prompt-texto-noticia.md", "icone": "chat"}
+        {"t": "jsonld-newsarticle.json (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "arquivo"},
+        {"t": "prompt-texto-noticia.md (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "chat"}
       ]
     }
   ]

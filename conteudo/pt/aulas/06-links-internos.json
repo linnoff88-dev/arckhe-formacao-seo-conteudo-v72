@@ -115,7 +115,7 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "Google: links rastreáveis e âncoras (inglês)", "href": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable", "icone": "lupa"},
-        {"t": "auditoria.sh (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/tools/auditoria.sh", "icone": "terminal"}
+        {"t": "auditoria.sh (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "terminal"}
       ]
     }
   ]

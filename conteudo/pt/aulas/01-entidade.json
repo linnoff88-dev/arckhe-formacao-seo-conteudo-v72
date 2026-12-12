@@ -120,7 +120,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Modelo jsonld-entidade.json (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/templates/jsonld-entidade.json", "icone": "arquivo"},
+        {"t": "Modelo jsonld-entidade.json (ARCKHÉSEO, MIT)", "href": "https://github.com/linnoff88-dev/arckhe-formacao-seo-conteudo-v72/", "icone": "arquivo"},
         {"t": "Validador de schema.org", "href": "https://validator.schema.org/", "icone": "check"},
         {"t": "Google: dados estruturados de organização (inglês)", "href": "https://developers.google.com/search/docs/appearance/structured-data/organization", "icone": "lupa"},
         {"t": "Google: conteúdo útil e confiável (inglês)", "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content", "icone": "lupa"}

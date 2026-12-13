@@ -106,7 +106,7 @@
             "Links to the pillar page, 2 to 4 sister pages, and 2 catalog items (lesson 6)."
           ],
           "exemplo": {
-            "rot": "At INEMA",
+            "rot": "At ARCKHÉ AI",
             "texto": "Pillar pages 2 and 3 and the JARVIS question page were published on 09/24/2026; the pillar drafts were about 3,150 and 2,450 words."
           }
         }
@@ -223,7 +223,7 @@
             "Copy the FAQ from another page of yours."
           ],
           "certa": 2,
-          "explica": "A made-up or copied FAQ was part of the problem with INEMA's thin listing pages (identical FAQ on all of them).",
+          "explica": "A made-up or copied FAQ was part of the problem with ARCKHÉ AI's thin listing pages (identical FAQ on all of them).",
           "ref": "passos"
         }
       ]
@@ -266,7 +266,7 @@
         },
         {
           "t": "inemaSEO quality checklist (MIT)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
           "icone": "check"
         }
       ]

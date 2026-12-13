@@ -211,8 +211,8 @@
       "links": [
         {"t": "Google: políticas de spam (inglês)", "href": "https://developers.google.com/search/docs/essentials/spam-policies", "icone": "escudo"},
         {"t": "Google: conteúdo gerado com IA (inglês)", "href": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content", "icone": "robo"},
-        {"t": "Checklist de qualidade do inemaSEO (MIT)", "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"},
-        {"t": "inemaSEO sistemas: ferramentas abertas", "href": "https://github.com/inematds/inemaseo-sistemas", "icone": "terminal"}
+        {"t": "Checklist de qualidade do inemaSEO (MIT)", "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"},
+        {"t": "inemaSEO sistemas: ferramentas abertas", "href": "https://github.com/linnoff88-dev/inemaseo-sistemas", "icone": "terminal"}
       ]
     }
   ]

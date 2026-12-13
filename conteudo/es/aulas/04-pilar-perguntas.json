@@ -106,7 +106,7 @@
             "Enlaces a la página pilar, 2 a 4 hermanas y 2 ítems del catálogo (clase 6)."
           ],
           "exemplo": {
-            "rot": "En INEMA",
+            "rot": "En ARCKHÉ AI",
             "texto": "Los pilares 2 y 3 y la página de pregunta de JARVIS se publicaron el 24/09/2026; los borradores de los pilares tenían cerca de 3.150 y 2.450 palabras."
           }
         }
@@ -223,7 +223,7 @@
             "Copiar el FAQ de otra página tuya."
           ],
           "certa": 2,
-          "explica": "El FAQ inventado o copiado fue parte del problema de las fichas delgadas de INEMA (FAQ idéntico en todas).",
+          "explica": "El FAQ inventado o copiado fue parte del problema de las fichas delgadas de ARCKHÉ AI (FAQ idéntico en todas).",
           "ref": "passos"
         }
       ]
@@ -266,7 +266,7 @@
         },
         {
           "t": "Checklist de calidad de inemaSEO (MIT)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
           "icone": "check"
         }
       ]

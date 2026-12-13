@@ -112,7 +112,7 @@
             "Los marcados de cada página (artículo, noticia, curso) apuntan a él por @id, sin repetir datos."
           ],
           "exemplo": {
-            "rot": "En inema.club",
+            "rot": "En arckhe",
             "texto": "El 24/09/2026 la Person #nei y la Organization #organization pasaron a salir en todas las páginas del portal (commit 965d901)."
           }
         },
@@ -157,11 +157,11 @@
         "abas": [
           {
             "rot": "Salida capturada (19/10/2026)",
-            "html": "<p>JSON-LD de la home de inema.club, solo los ítems con @id:</p><pre>EducationalOrganization  https://www.inema.club/#organization  sameAs: 5\nPerson                   https://www.inema.club/#nei           sameAs: 1\nWebSite                  https://www.inema.club/#website</pre><p>En una página de pregunta del mismo sitio:</p><pre>publisher → {\"@id\": \"https://www.inema.club/#organization\"}</pre>"
+            "html": "<p>JSON-LD de la home de arckhe, solo los ítems con @id:</p><pre>EducationalOrganization  https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/#organization  sameAs: 5\nPerson                   https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/#nei           sameAs: 1\nWebSite                  https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/#website</pre><p>En una página de pregunta del mismo sitio:</p><pre>publisher → {\"@id\": \"https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/#organization\"}</pre>"
           },
           {
             "rot": "Colisión de nombre: el caso",
-            "html": "<p>El 10/07/2026, la batería de 20 preguntas fijas de INEMA corrió en Claude y en Gemini. INEMA apareció en <b>0 de 48</b> respuestas neutras en Claude y en <b>0 de 4</b> en Gemini.</p><p>Peor aún: \"¿Qué es INEMA?\" tuvo 4 de 4 respuestas sobre INEMA-BA, un organismo ambiental. Después de eso se publicaron 54 fichas en /conhecimento/ que dicen quién es INEMA.</p>"
+            "html": "<p>El 10/07/2026, la batería de 20 preguntas fijas de ARCKHÉ AI corrió en Claude y en Gemini. ARCKHÉ AI apareció en <b>0 de 48</b> respuestas neutras en Claude y en <b>0 de 4</b> en Gemini.</p><p>Peor aún: \"¿Qué es ARCKHÉ AI?\" tuvo 4 de 4 respuestas sobre ARCKHÉ AI-BA, un organismo ambiental. Después de eso se publicaron 54 fichas en /conhecimento/ que dicen quién es ARCKHÉ AI.</p>"
           },
           {
             "rot": "Errores comunes",
@@ -230,7 +230,7 @@
             "Falta de llms.txt."
           ],
           "certa": 1,
-          "explica": "Fue el caso de INEMA con INEMA-BA. La salida es dejar claro quién eres, en páginas y perfiles coherentes, y volver a medir después.",
+          "explica": "Fue el caso de ARCKHÉ AI con ARCKHÉ AI-BA. La salida es dejar claro quién eres, en páginas y perfiles coherentes, y volver a medir después.",
           "ref": "passos"
         },
         {
@@ -275,7 +275,7 @@
       "links": [
         {
           "t": "Modelo jsonld-entidade.json (inemaSEO, MIT)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/templates/jsonld-entidade.json",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/templates/jsonld-entidade.json",
           "icone": "arquivo"
         },
         {

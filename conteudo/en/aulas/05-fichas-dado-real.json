@@ -91,7 +91,7 @@
           "titulo": "The batch",
           "sub": "30/08/2026",
           "texto": [
-            "INEMA published 283 course listing pages in a single commit. Of the 6 listing pages in the sample, 5 were \"discovered, not indexed\" and had never been crawled."
+            "ARCKHÉ AI published 283 course listing pages in a single commit. Of the 6 listing pages in the sample, 5 were \"discovered, not indexed\" and had never been crawled."
           ]
         },
         {
@@ -132,7 +132,7 @@
         {
           "rot": "Run the check (validar_extracao.mjs)",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/inematds/inemaseo-metodo.git\ncd inemaseo-metodo\n# fonte.txt = text of the item's actual page\nnode tools/validar_extracao.mjs fonte.txt \"Hydration and folds\"\nnode tools/validar_extracao.mjs fonte.txt \"Natural-fermentation bread course with 12 lessons\""
+          "conteudo": "git clone https://github.com/linnoff88-dev/inemaseo-metodo.git\ncd inemaseo-metodo\n# fonte.txt = text of the item's actual page\nnode tools/validar_extracao.mjs fonte.txt \"Hydration and folds\"\nnode tools/validar_extracao.mjs fonte.txt \"Natural-fermentation bread course with 12 lessons\""
         },
         {
           "rot": "fonte.txt used in the example",
@@ -194,7 +194,7 @@
           "cert": true
         },
         {
-          "p": "Why weren't INEMA's 283 listing pages getting indexed?",
+          "p": "Why weren't ARCKHÉ AI's 283 listing pages getting indexed?",
           "opcoes": [
             "There was no llms.txt.",
             "They were thin and alike: 170 to 240 words, 47% shared vocabulary, an identical FAQ, all published at once.",
@@ -255,12 +255,12 @@
       "links": [
         {
           "t": "validar_extracao.mjs (inemaSEO, MIT)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/tools/validar_extracao.mjs",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/tools/validar_extracao.mjs",
           "icone": "terminal"
         },
         {
           "t": "prompt-ficha-extrativa.md (inemaSEO, MIT)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/templates/prompt-ficha-extrativa.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/templates/prompt-ficha-extrativa.md",
           "icone": "arquivo"
         },
         {

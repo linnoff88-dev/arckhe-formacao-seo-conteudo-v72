@@ -1,21 +1,21 @@
 {
   "id": "formacao-inemaseo-conteudo-v72",
   "lang": "en",
-  "url": "https://inematds.github.io/formacao-inemaseo-conteudo-v72/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/en/",
   "nome": "inemaSEO 2 — Content: pages only you can write",
   "sub": "inemaSEO Program · course 2 of 7",
   "volta": {
     "t": "inemaSEO Area",
-    "href": "https://eventos.inema.pro/inemaseo/"
+    "href": "https://eventos.arckhe.pro/inemaseo/"
   },
   "lado_card": {
     "rot": "inemaSEO Program",
     "t": "Course 2 of 7",
     "texto": "With your pages live, course 3 teaches you to measure: separate the brand, read URL Inspection, and turn impressions without clicks into a content plan.",
     "link": "Go to course 3",
-    "href": "https://inematds.github.io/formacao-inemaseo-medicao-v72/"
+    "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/formacao-inemaseo-medicao-v72/"
   },
-  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.2 format · <a href=\"https://eventos.inema.pro/inemaseo/\">eventos.inema.pro/inemaseo</a> · <a href=\"https://github.com/inematds/inemaseo-metodo\">inemaSEO method (MIT)</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ AI Learning v7.2 format · <a href=\"https://eventos.arckhe.pro/inemaseo/\">eventos.arckhe.pro/inemaseo</a> · <a href=\"https://github.com/linnoff88-dev/inemaseo-metodo\">inemaSEO method (MIT)</a> · <a href=\"https://arckhe/\">arckhe</a>",
   "videos": {},
   "inicio": {
     "kicker": "inemaSEO Program · course 2 of 7 · 8 lessons",
@@ -24,7 +24,7 @@
     "cta": "Start with lesson 1",
     "cta2": {
       "t": "See the inemaSEO Area",
-      "href": "https://eventos.inema.pro/inemaseo/"
+      "href": "https://eventos.arckhe.pro/inemaseo/"
     },
     "capa_alt": "The owner of a small artisan bakery writes in a notebook next to the laptop, at the wooden counter.",
     "numeros": [
@@ -72,7 +72,7 @@
           "<b>2 Content</b> (this course) and <b>3 Measurement</b>: the pages only you can write and the number that matters, searches that don't include your brand.",
           "<b>4 In AIs</b>, <b>5 With Agents</b>, and <b>6 Professional</b>: official AI dashboards, agents doing the repetitive work, and SEO as a service.",
           "<b>7 Systems</b>: the 5 open tools of inemaseo-sistemas, your own open Semrush.",
-          "All of them follow the <a href=\"https://github.com/inematds/inemaseo-metodo\">inemaSEO method</a>, open (MIT), applied on the INEMA portal, news site, and events site."
+          "All of them follow the <a href=\"https://github.com/linnoff88-dev/inemaseo-metodo\">inemaSEO method</a>, open (MIT), applied on the ARCKHÉ AI portal, news site, and events site."
         ]
       }
     ]

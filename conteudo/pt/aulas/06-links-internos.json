@@ -46,7 +46,7 @@
          "texto": ["A página nova e as edições da escada sobem juntas. \"Depois eu linko\" é como nascem páginas órfãs."]},
         {"titulo": "Conferir no HTML", "sub": "o que o robô vê",
          "texto": ["Rode o raio-x na página nova e nas antigas: a linha \"links internos no HTML\" mostra se os links estão no HTML do servidor.", "Catálogo com busca no navegador também precisa de links no HTML: um índice recolhido (details) resolve sem mudar o visual."],
-         "exemplo": {"rot": "No INEMA", "texto": "Em 30/09/2026 a página de cursos virou \"só busca\" e 310 fichas perderam o único link interno renderizado no servidor. A correção foi um índice recolhido, sem mudança visual."}}
+         "exemplo": {"rot": "No ARCKHÉ AI", "texto": "Em 30/09/2026 a página de cursos virou \"só busca\" e 310 fichas perderam o único link interno renderizado no servidor. A correção foi um índice recolhido, sem mudança visual."}}
       ]
     },
     {
@@ -64,7 +64,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "Saída capturada (19/10/2026)", "html": "<pre>$ tools/auditoria.sh https://www.inema.club / /cursos/\n-- /  [200]\n   links internos no HTML: 27\n-- /cursos/  [200]\n   title:     Cursos de inteligência artificial, agentes e automação | INEMA.club\n   links internos no HTML: 335</pre><p>Com o índice recolhido, a página de cursos entrega os links no HTML do servidor, mesmo sendo uma busca no navegador.</p>"},
+          {"rot": "Saída capturada (19/10/2026)", "html": "<pre>$ tools/auditoria.sh https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/arckhe-formacao-seo-conteudo-v72 / /cursos/\n-- /  [200]\n   links internos no HTML: 27\n-- /cursos/  [200]\n   title:     Cursos de inteligência artificial, agentes e automação | ARCKHÉ AI\n   links internos no HTML: 335</pre><p>Com o índice recolhido, a página de cursos entrega os links no HTML do servidor, mesmo sendo uma busca no navegador.</p>"},
           {"rot": "Erros comuns", "html": "<ul><li><b>\"Clique aqui\"</b>: a âncora não diz do que é a página.</li><li><b>Links só por JavaScript</b>: o rastreador pode não ver.</li><li><b>Bloco \"outros sites da rede\"</b> em toda página: link entre sites é contextual e raro.</li></ul>"}
         ]
       }
@@ -92,7 +92,7 @@
          "certa": 1, "explica": "É o hábito que impede a página nova de nascer órfã.", "ref": "diagrama", "cert": true},
         {"p": "O catálogo virou uma busca no navegador e as fichas sumiram do índice. Causa provável?",
          "opcoes": ["Falta de FAQ.", "Os links das fichas não estão mais no HTML entregue pelo servidor.", "Título longo.", "Excesso de imagens."],
-         "certa": 1, "explica": "Foi o caso do INEMA: 310 fichas perderam o único link renderizado no servidor. Um índice recolhido resolveu.", "ref": "passos"},
+         "certa": 1, "explica": "Foi o caso do ARCKHÉ AI: 310 fichas perderam o único link renderizado no servidor. Um índice recolhido resolveu.", "ref": "passos"},
         {"p": "Qual âncora é melhor?",
          "opcoes": ["\"clique aqui\"", "\"saiba mais\"", "\"como fazer levain em casa\"", "\"link\""],
          "certa": 2, "explica": "Âncora descritiva diz ao leitor e ao buscador do que é a página de destino.", "ref": "diagrama"},
@@ -115,7 +115,7 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "Google: links rastreáveis e âncoras (inglês)", "href": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable", "icone": "lupa"},
-        {"t": "auditoria.sh (inemaSEO, MIT)", "href": "https://github.com/inematds/inemaseo-metodo/blob/main/tools/auditoria.sh", "icone": "terminal"}
+        {"t": "auditoria.sh (inemaSEO, MIT)", "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/tools/auditoria.sh", "icone": "terminal"}
       ]
     }
   ]
